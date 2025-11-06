@@ -3,98 +3,28 @@ import Link from "next/link";
 export default function Home() {
   return (
     <div className="min-h-screen bg-white">
-      {/* Top Info Bar */}
-      <div className="bg-gradient-to-r from-purple-600 to-pink-600 text-white py-2 px-4">
-        <div className="max-w-7xl mx-auto flex flex-wrap justify-between items-center text-sm">
-          <div className="flex items-center gap-6">
-            <span className="flex items-center gap-2">📞 (555) 123-4567</span>
-            <span className="flex items-center gap-2">
-              ✉️ info@tinystars.com
-            </span>
-          </div>
-          <div className="flex items-center gap-4">
-            <span>⏰ Mon-Fri: 7AM - 6PM</span>
-            <span className="bg-white/20 px-3 py-1 rounded-full text-xs font-semibold">
-              Licensed & Accredited
-            </span>
-          </div>
-        </div>
-      </div>
-
-      {/* Navigation */}
-      <nav className="sticky top-0 bg-white shadow-md z-50 border-b-2 border-purple-100">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
-          <div className="flex items-center justify-between">
-            <Link href="/" className="flex items-center space-x-3">
-              <div className="w-12 h-12 bg-gradient-to-br from-purple-500 to-pink-500 rounded-lg flex items-center justify-center">
-                <span className="text-white text-2xl font-bold">LPS</span>
-              </div>
-              <div>
-                <h1 className="text-2xl font-bold text-gray-800">
-                  Lancehawks Preschool
-                </h1>
-                <p className="text-xs text-gray-500">
-                  Nurturing Young Minds Since 2009
-                </p>
-              </div>
-            </Link>
-            <div className="hidden md:flex space-x-8">
-              <Link href="/" className="text-purple-600 font-semibold">
-                Home
-              </Link>
-              <Link
-                href="/about"
-                className="text-gray-700 hover:text-purple-600 font-medium transition-colors"
-              >
-                About Us
-              </Link>
-              <Link
-                href="/programs"
-                className="text-gray-700 hover:text-purple-600 font-medium transition-colors"
-              >
-                Programs
-              </Link>
-              <Link
-                href="/admissions"
-                className="text-gray-700 hover:text-purple-600 font-medium transition-colors"
-              >
-                Admissions
-              </Link>
-              <Link
-                href="/contact"
-                className="text-gray-700 hover:text-purple-600 font-medium transition-colors"
-              >
-                Contact
-              </Link>
-            </div>
-            <Link href="/contact">
-              <button className="bg-gradient-to-r from-purple-600 to-pink-600 text-white px-6 py-3 rounded-lg font-semibold hover:shadow-lg transform hover:scale-105 transition-all duration-300">
-                Schedule Tour
-              </button>
-            </Link>
-          </div>
-        </div>
-      </nav>
 
       {/* Hero Section */}
-      <section className="bg-gradient-to-br from-purple-50 via-pink-50 to-white py-16 px-4 sm:px-6 lg:px-8">
+      <section className="bg-gradient-to-br from-purple-50 via-pink-50 to-white py-8 sm:py-12 lg:py-16 px-4 sm:px-6 lg:px-8">
         <div className="max-w-7xl mx-auto">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center">
             {/* Left Content */}
-            <div className="space-y-6">
-              <div className="inline-flex items-center gap-2 bg-purple-100 px-4 py-2 rounded-full">
+            <div className="space-y-4 sm:space-y-6">
+              <div className="inline-flex items-center gap-2 bg-purple-100 px-3 sm:px-4 py-2 rounded-full border border-purple-300">
                 <span className="w-2 h-2 bg-green-500 rounded-full animate-pulse"></span>
-                <span className="text-sm font-semibold text-purple-800">
+                <span className="text-xs sm:text-sm font-semibold text-purple-800">
                   Now Enrolling for Fall 2026
                 </span>
               </div>
 
-              <h1 className="text-4xl lg:text-6xl font-bold text-gray-900 leading-tight">
+              <h1 className="text-3xl sm:text-4xl lg:text-6xl font-bold text-gray-900 leading-tight">
                 Where Every Child
-                <span className="block text-purple-600">Thrives & Grows</span>
+                <span className="block text-transparent bg-clip-text bg-gradient-to-r from-purple-600 to-pink-600">
+                  Thrives & Grows
+                </span>
               </h1>
 
-              <p className="text-lg text-gray-600 leading-relaxed">
+              <p className="text-base sm:text-lg text-gray-600 leading-relaxed">
                 A nurturing, play-based learning environment where children ages
                 2-5 develop essential skills for lifelong success. Licensed,
                 accredited, and trusted by families for over 15 years.
@@ -102,10 +32,10 @@ export default function Home() {
 
               {/* Key Benefits */}
               <div className="space-y-3">
-                <div className="flex items-center gap-3">
-                  <div className="w-6 h-6 bg-green-500 rounded-full flex items-center justify-center flex-shrink-0">
+                <div className="flex items-center gap-2 sm:gap-3">
+                  <div className="w-5 h-5 sm:w-6 sm:h-6 bg-green-500 rounded-full flex items-center justify-center flex-shrink-0">
                     <svg
-                      className="w-4 h-4 text-white"
+                      className="w-3 h-3 sm:w-4 sm:h-4 text-white"
                       fill="none"
                       stroke="currentColor"
                       viewBox="0 0 24 24"
@@ -118,14 +48,14 @@ export default function Home() {
                       />
                     </svg>
                   </div>
-                  <span className="text-gray-700 font-medium">
+                  <span className="text-sm sm:text-base text-gray-700 font-medium">
                     State Licensed & Nationally Accredited
                   </span>
                 </div>
-                <div className="flex items-center gap-3">
-                  <div className="w-6 h-6 bg-green-500 rounded-full flex items-center justify-center flex-shrink-0">
+                <div className="flex items-center gap-2 sm:gap-3">
+                  <div className="w-5 h-5 sm:w-6 sm:h-6 bg-green-500 rounded-full flex items-center justify-center flex-shrink-0">
                     <svg
-                      className="w-4 h-4 text-white"
+                      className="w-3 h-3 sm:w-4 sm:h-4 text-white"
                       fill="none"
                       stroke="currentColor"
                       viewBox="0 0 24 24"
@@ -138,14 +68,14 @@ export default function Home() {
                       />
                     </svg>
                   </div>
-                  <span className="text-gray-700 font-medium">
+                  <span className="text-sm sm:text-base text-gray-700 font-medium">
                     Experienced, Certified Teachers (5:1 Ratio)
                   </span>
                 </div>
-                <div className="flex items-center gap-3">
-                  <div className="w-6 h-6 bg-green-500 rounded-full flex items-center justify-center flex-shrink-0">
+                <div className="flex items-center gap-2 sm:gap-3">
+                  <div className="w-5 h-5 sm:w-6 sm:h-6 bg-green-500 rounded-full flex items-center justify-center flex-shrink-0">
                     <svg
-                      className="w-4 h-4 text-white"
+                      className="w-3 h-3 sm:w-4 sm:h-4 text-white"
                       fill="none"
                       stroke="currentColor"
                       viewBox="0 0 24 24"
@@ -158,56 +88,66 @@ export default function Home() {
                       />
                     </svg>
                   </div>
-                  <span className="text-gray-700 font-medium">
+                  <span className="text-sm sm:text-base text-gray-700 font-medium">
                     Research-Based Curriculum & Safe Facilities
                   </span>
                 </div>
               </div>
 
-              <div className="flex flex-col sm:flex-row gap-4 pt-4">
-                <button className="bg-gradient-to-r from-purple-600 to-pink-600 text-white px-8 py-4 rounded-lg font-bold text-lg hover:shadow-xl transform hover:scale-105 transition-all duration-300">
-                  Schedule a Tour
-                </button>
-                <button className="bg-white text-purple-600 px-8 py-4 rounded-lg font-bold text-lg hover:shadow-lg transition-all duration-300 border-2 border-purple-600">
-                  View Programs
-                </button>
+              <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 pt-2 sm:pt-4">
+                <Link href="/contact" className="w-full sm:w-auto">
+                  <button className="w-full bg-gradient-to-r from-purple-600 to-pink-600 text-white px-6 sm:px-8 py-3 sm:py-4 rounded-lg font-bold text-base sm:text-lg hover:shadow-xl transform hover:scale-105 transition-all duration-300">
+                    Schedule a Tour
+                  </button>
+                </Link>
+                <Link href="/programs" className="w-full sm:w-auto">
+                  <button className="w-full bg-white text-purple-600 px-6 sm:px-8 py-3 sm:py-4 rounded-lg font-bold text-base sm:text-lg hover:shadow-lg transition-all duration-300 border-2 border-purple-600">
+                    View Programs
+                  </button>
+                </Link>
               </div>
             </div>
 
             {/* Right Content - Hero Image */}
-            <div className="relative">
-              <div className="relative rounded-2xl overflow-hidden shadow-2xl">
+            <div className="relative mt-8 lg:mt-0">
+              <div className="relative rounded-xl sm:rounded-2xl overflow-hidden shadow-2xl">
                 <img
-                  src="https://images.unsplash.com/photo-1587654780291-39c9404d746b?w=800&h=600&fit=crop"
-                  alt="Happy children learning in a bright classroom"
-                  className="w-full h-[500px] object-cover"
+                  src="https://images.unsplash.com/photo-1516627145497-ae6968895b74?w=800&h=600&fit=crop"
+                  alt="Happy children playing and learning together in a colorful preschool classroom"
+                  className="w-full h-[300px] sm:h-[400px] lg:h-[500px] object-cover"
                 />
                 {/* Overlay Stats */}
-                <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/70 to-transparent p-6">
-                  <div className="grid grid-cols-3 gap-4 text-white">
+                <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/70 to-transparent p-4 sm:p-6">
+                  <div className="grid grid-cols-3 gap-2 sm:gap-4 text-white">
                     <div className="text-center">
-                      <div className="text-3xl font-bold">500+</div>
-                      <div className="text-sm">Happy Families</div>
+                      <div className="text-xl sm:text-2xl lg:text-3xl font-bold">
+                        500+
+                      </div>
+                      <div className="text-xs sm:text-sm">Happy Families</div>
                     </div>
                     <div className="text-center border-l border-r border-white/30">
-                      <div className="text-3xl font-bold">15+</div>
-                      <div className="text-sm">Years Experience</div>
+                      <div className="text-xl sm:text-2xl lg:text-3xl font-bold">
+                        15+
+                      </div>
+                      <div className="text-xs sm:text-sm">Years Experience</div>
                     </div>
                     <div className="text-center">
-                      <div className="text-3xl font-bold">5:1</div>
-                      <div className="text-sm">Student Ratio</div>
+                      <div className="text-xl sm:text-2xl lg:text-3xl font-bold">
+                        5:1
+                      </div>
+                      <div className="text-xs sm:text-sm">Student Ratio</div>
                     </div>
                   </div>
                 </div>
               </div>
-              {/* Trust Badge */}
-              <div className="absolute -top-4 -right-4 bg-white rounded-full p-4 shadow-xl border-4 border-purple-100">
+              {/* Trust Badge - Accreditation */}
+              <div className="absolute -top-3 -right-3 sm:-top-4 sm:-right-4 bg-white rounded-lg sm:rounded-xl p-3 sm:p-4 shadow-xl border-2 border-purple-200">
                 <div className="text-center">
-                  <div className="text-2xl font-bold text-purple-600">
-                    ★★★★★
+                  <div className="text-xs text-purple-600 font-bold uppercase tracking-wide mb-1">
+                    Accredited
                   </div>
-                  <div className="text-xs text-gray-600 font-semibold">
-                    5-Star Rated
+                  <div className="text-lg sm:text-2xl font-bold text-purple-700">
+                    NAEYC
                   </div>
                 </div>
               </div>
@@ -833,81 +773,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
-      {/* Footer */}
-      <footer className="bg-purple-900 text-white py-12 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-7xl mx-auto">
-          <div className="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
-            <div>
-              <div className="flex items-center space-x-2 mb-4">
-                <div className="w-10 h-10 bg-gradient-to-br from-pink-400 to-purple-500 rounded-full flex items-center justify-center text-xl">
-                  🎨
-                </div>
-                <span className="text-xl font-bold">Tiny Stars</span>
-              </div>
-              <p className="text-purple-200">
-                Where traditional values meet modern education
-              </p>
-            </div>
-            <div>
-              <h4 className="font-bold mb-4">Quick Links</h4>
-              <ul className="space-y-2 text-purple-200">
-                <li>
-                  <Link
-                    href="/"
-                    className="hover:text-pink-300 transition-colors"
-                  >
-                    Home
-                  </Link>
-                </li>
-                <li>
-                  <Link
-                    href="/about"
-                    className="hover:text-pink-300 transition-colors"
-                  >
-                    About Us
-                  </Link>
-                </li>
-                <li>
-                  <Link
-                    href="/programs"
-                    className="hover:text-pink-300 transition-colors"
-                  >
-                    Programs
-                  </Link>
-                </li>
-                <li>
-                  <Link
-                    href="/admissions"
-                    className="hover:text-pink-300 transition-colors"
-                  >
-                    Admissions
-                  </Link>
-                </li>
-              </ul>
-            </div>
-            <div>
-              <h4 className="font-bold mb-4">Contact</h4>
-              <ul className="space-y-2 text-purple-200">
-                <li>📞 (555) 123-4567</li>
-                <li>✉️ info@tinystars.com</li>
-                <li>📍 123 Education Lane</li>
-              </ul>
-            </div>
-            <div>
-              <h4 className="font-bold mb-4">Hours</h4>
-              <ul className="space-y-2 text-purple-200">
-                <li>Monday - Friday</li>
-                <li>7:00 AM - 6:00 PM</li>
-                <li className="pt-2">Saturday: Tours only</li>
-              </ul>
-            </div>
-          </div>
-          <div className="border-t border-purple-700 pt-8 text-center text-purple-200">
-            <p>&copy; 2024 Tiny Stars Preschool. All rights reserved.</p>
-          </div>
-        </div>
-      </footer>
     </div>
   );
 }
