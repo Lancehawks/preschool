@@ -3,7 +3,6 @@ import Link from "next/link";
 export default function About() {
   return (
     <div className="min-h-screen bg-white">
-
       {/* Hero Section */}
       <section className="relative py-20 px-4 bg-gradient-to-br from-orange-50 via-pink-50 to-purple-50">
         <div className="max-w-7xl mx-auto">
@@ -15,7 +14,8 @@ export default function About() {
               About Tiny Stars Preschool
             </h1>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Where traditional Indian values meet modern early childhood education
+              Where traditional Indian values meet modern early childhood
+              education
             </p>
           </div>
         </div>
@@ -26,22 +26,28 @@ export default function About() {
         <div className="max-w-7xl mx-auto">
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div>
-              <h2 className="text-4xl font-bold text-gray-900 mb-6">Our Story</h2>
+              <h2 className="text-4xl font-bold text-gray-900 mb-6">
+                Our Story
+              </h2>
               <p className="text-gray-600 mb-4 leading-relaxed">
-                Founded in 2009, Tiny Stars Preschool was born from a vision to create a nurturing
-                environment that blends the rich traditions of Indian culture with contemporary
-                educational practices. We believe in holistic development - nurturing not just the
-                mind, but also the heart and spirit of every child.
+                Founded in 2009, Tiny Stars Preschool was born from a vision to
+                create a nurturing environment that blends the rich traditions
+                of Indian culture with contemporary educational practices. We
+                believe in holistic development - nurturing not just the mind,
+                but also the heart and spirit of every child.
               </p>
               <p className="text-gray-600 mb-4 leading-relaxed">
-                Our approach is rooted in the ancient Indian concept of <span className="font-semibold text-purple-700">"Sanskar"</span>
-                - imparting good values and culture. We integrate traditional Indian values like
-                respect for elders, compassion for all living beings, and the importance of family,
-                while ensuring children are prepared for a global future.
+                Our approach is rooted in the ancient Indian concept of{" "}
+                <span className="font-semibold text-purple-700">"Sanskar"</span>
+                - imparting good values and culture. We integrate traditional
+                Indian values like respect for elders, compassion for all living
+                beings, and the importance of family, while ensuring children
+                are prepared for a global future.
               </p>
               <p className="text-gray-600 leading-relaxed">
-                Over the past 15 years, we have nurtured over 2,000 children, watching them grow
-                into confident, kind, and curious individuals ready to make their mark on the world.
+                Over the past 15 years, we have nurtured over 2,000 children,
+                watching them grow into confident, kind, and curious individuals
+                ready to make their mark on the world.
               </p>
             </div>
             <div className="relative">
@@ -63,62 +69,83 @@ export default function About() {
       <section className="py-16 px-4 bg-gradient-to-br from-orange-50 to-pink-50">
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-12">
-            <h2 className="text-4xl font-bold text-gray-900 mb-4">Our Core Values</h2>
-            <p className="text-xl text-gray-600">Rooted in Indian Traditions, Growing Global Citizens</p>
+            <h2 className="text-4xl font-bold text-gray-900 mb-4">
+              Our Core Values
+            </h2>
+            <p className="text-xl text-gray-600">
+              Rooted in Indian Traditions, Growing Global Citizens
+            </p>
           </div>
           <div className="grid md:grid-cols-3 gap-8">
             <div className="bg-white p-8 rounded-xl shadow-lg border-t-4 border-orange-500">
               <div className="text-5xl mb-4">🙏</div>
-              <h3 className="text-2xl font-bold text-gray-900 mb-3">Sanskar (Values)</h3>
+              <h3 className="text-2xl font-bold text-gray-900 mb-3">
+                Sanskar (Values)
+              </h3>
               <p className="text-gray-600">
-                We instill timeless Indian values - respect for elders, gratitude, humility, and
-                compassion. Children learn "Namaste" as more than a greeting; it's a gesture of
-                respect and recognizing the divine in everyone.
+                We instill timeless Indian values - respect for elders,
+                gratitude, humility, and compassion. Children learn "Namaste" as
+                more than a greeting; it's a gesture of respect and recognizing
+                the divine in everyone.
               </p>
             </div>
             <div className="bg-white p-8 rounded-xl shadow-lg border-t-4 border-green-500">
               <div className="text-5xl mb-4">🌱</div>
-              <h3 className="text-2xl font-bold text-gray-900 mb-3">Holistic Growth</h3>
+              <h3 className="text-2xl font-bold text-gray-900 mb-3">
+                Holistic Growth
+              </h3>
               <p className="text-gray-600">
-                Drawing from the ancient gurukul system, we focus on the complete development of
-                the child - mental, physical, emotional, and spiritual. Our curriculum includes
-                yoga, meditation, and mindfulness practices.
+                Drawing from the ancient gurukul system, we focus on the
+                complete development of the child - mental, physical, emotional,
+                and spiritual. Our curriculum includes yoga, meditation, and
+                mindfulness practices.
               </p>
             </div>
             <div className="bg-white p-8 rounded-xl shadow-lg border-t-4 border-purple-500">
               <div className="text-5xl mb-4">🌍</div>
-              <h3 className="text-2xl font-bold text-gray-900 mb-3">Unity in Diversity</h3>
+              <h3 className="text-2xl font-bold text-gray-900 mb-3">
+                Unity in Diversity
+              </h3>
               <p className="text-gray-600">
-                Celebrating India's beautiful diversity, we teach children about different festivals,
-                languages, and traditions. From Diwali to Eid, Holi to Christmas - children learn
-                to appreciate and celebrate all cultures.
+                Celebrating India's beautiful diversity, we teach children about
+                different festivals, languages, and traditions. From Diwali to
+                Eid, Holi to Christmas - children learn to appreciate and
+                celebrate all cultures.
               </p>
             </div>
             <div className="bg-white p-8 rounded-xl shadow-lg border-t-4 border-pink-500">
               <div className="text-5xl mb-4">📚</div>
-              <h3 className="text-2xl font-bold text-gray-900 mb-3">Love for Learning</h3>
+              <h3 className="text-2xl font-bold text-gray-900 mb-3">
+                Love for Learning
+              </h3>
               <p className="text-gray-600">
-                Inspired by the Indian reverence for knowledge (Vidya), we cultivate curiosity and
-                a lifelong love for learning. We celebrate Saraswati Puja, honoring the goddess
-                of knowledge and wisdom.
+                Inspired by the Indian reverence for knowledge (Vidya), we
+                cultivate curiosity and a lifelong love for learning. We
+                celebrate Saraswati Puja, honoring the goddess of knowledge and
+                wisdom.
               </p>
             </div>
             <div className="bg-white p-8 rounded-xl shadow-lg border-t-4 border-blue-500">
               <div className="text-5xl mb-4">👨‍👩‍👧‍👦</div>
-              <h3 className="text-2xl font-bold text-gray-900 mb-3">Family Partnership</h3>
+              <h3 className="text-2xl font-bold text-gray-900 mb-3">
+                Family Partnership
+              </h3>
               <p className="text-gray-600">
-                Embracing the Indian joint family spirit, we believe in strong parent-teacher
-                partnerships. Regular family engagement activities and cultural celebrations
-                strengthen our community bonds.
+                Embracing the Indian joint family spirit, we believe in strong
+                parent-teacher partnerships. Regular family engagement
+                activities and cultural celebrations strengthen our community
+                bonds.
               </p>
             </div>
             <div className="bg-white p-8 rounded-xl shadow-lg border-t-4 border-yellow-500">
               <div className="text-5xl mb-4">🎨</div>
-              <h3 className="text-2xl font-bold text-gray-900 mb-3">Creative Expression</h3>
+              <h3 className="text-2xl font-bold text-gray-900 mb-3">
+                Creative Expression
+              </h3>
               <p className="text-gray-600">
-                Through Indian classical arts, folk dances, storytelling from Panchatantra and
-                Jataka tales, children explore their creativity while connecting with their
-                cultural heritage.
+                Through Indian classical arts, folk dances, storytelling from
+                Panchatantra and Jataka tales, children explore their creativity
+                while connecting with their cultural heritage.
               </p>
             </div>
           </div>
@@ -129,8 +156,12 @@ export default function About() {
       <section className="py-16 px-4">
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-12">
-            <h2 className="text-4xl font-bold text-gray-900 mb-4">World-Class Facilities</h2>
-            <p className="text-xl text-gray-600">Creating the Perfect Environment for Learning</p>
+            <h2 className="text-4xl font-bold text-gray-900 mb-4">
+              World-Class Facilities
+            </h2>
+            <p className="text-xl text-gray-600">
+              Creating the Perfect Environment for Learning
+            </p>
           </div>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             <div className="bg-white rounded-xl shadow-lg overflow-hidden">
@@ -140,10 +171,13 @@ export default function About() {
                 className="w-full h-48 object-cover"
               />
               <div className="p-6">
-                <h3 className="text-xl font-bold text-gray-900 mb-2">Bright Classrooms</h3>
+                <h3 className="text-xl font-bold text-gray-900 mb-2">
+                  Bright Classrooms
+                </h3>
                 <p className="text-gray-600">
-                  Spacious, well-lit rooms decorated with educational materials and vibrant
-                  Indian art, creating an engaging learning atmosphere.
+                  Spacious, well-lit rooms decorated with educational materials
+                  and vibrant Indian art, creating an engaging learning
+                  atmosphere.
                 </p>
               </div>
             </div>
@@ -154,10 +188,13 @@ export default function About() {
                 className="w-full h-48 object-cover"
               />
               <div className="p-6">
-                <h3 className="text-xl font-bold text-gray-900 mb-2">Safe Play Areas</h3>
+                <h3 className="text-xl font-bold text-gray-900 mb-2">
+                  Safe Play Areas
+                </h3>
                 <p className="text-gray-600">
-                  Secured outdoor spaces with age-appropriate equipment, sandpits, and shaded
-                  areas for physical development and outdoor learning.
+                  Secured outdoor spaces with age-appropriate equipment,
+                  sandpits, and shaded areas for physical development and
+                  outdoor learning.
                 </p>
               </div>
             </div>
@@ -168,10 +205,13 @@ export default function About() {
                 className="w-full h-48 object-cover"
               />
               <div className="p-6">
-                <h3 className="text-xl font-bold text-gray-900 mb-2">Activity Rooms</h3>
+                <h3 className="text-xl font-bold text-gray-900 mb-2">
+                  Activity Rooms
+                </h3>
                 <p className="text-gray-600">
-                  Dedicated spaces for arts & crafts, music, dance, and yoga where children
-                  explore their creativity and cultural expression.
+                  Dedicated spaces for arts & crafts, music, dance, and yoga
+                  where children explore their creativity and cultural
+                  expression.
                 </p>
               </div>
             </div>
@@ -182,10 +222,13 @@ export default function About() {
                 className="w-full h-48 object-cover"
               />
               <div className="p-6">
-                <h3 className="text-xl font-bold text-gray-900 mb-2">Library Corner</h3>
+                <h3 className="text-xl font-bold text-gray-900 mb-2">
+                  Library Corner
+                </h3>
                 <p className="text-gray-600">
-                  Cozy reading nooks with diverse books including Indian folktales, moral
-                  stories, and contemporary literature in multiple languages.
+                  Cozy reading nooks with diverse books including Indian
+                  folktales, moral stories, and contemporary literature in
+                  multiple languages.
                 </p>
               </div>
             </div>
@@ -196,10 +239,13 @@ export default function About() {
                 className="w-full h-48 object-cover"
               />
               <div className="p-6">
-                <h3 className="text-xl font-bold text-gray-900 mb-2">Nutrition Center</h3>
+                <h3 className="text-xl font-bold text-gray-900 mb-2">
+                  Nutrition Center
+                </h3>
                 <p className="text-gray-600">
-                  Clean kitchen facilities providing fresh, healthy meals with Indian and
-                  continental options, accommodating all dietary preferences.
+                  Clean kitchen facilities providing fresh, healthy meals with
+                  Indian and continental options, accommodating all dietary
+                  preferences.
                 </p>
               </div>
             </div>
@@ -210,10 +256,13 @@ export default function About() {
                 className="w-full h-48 object-cover"
               />
               <div className="p-6">
-                <h3 className="text-xl font-bold text-gray-900 mb-2">Safety & Security</h3>
+                <h3 className="text-xl font-bold text-gray-900 mb-2">
+                  Safety & Security
+                </h3>
                 <p className="text-gray-600">
-                  24/7 CCTV monitoring, secure entry systems, trained security personnel,
-                  and comprehensive safety protocols for complete peace of mind.
+                  24/7 CCTV monitoring, secure entry systems, trained security
+                  personnel, and comprehensive safety protocols for complete
+                  peace of mind.
                 </p>
               </div>
             </div>
@@ -225,8 +274,12 @@ export default function About() {
       <section className="py-16 px-4 bg-gray-50">
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-12">
-            <h2 className="text-4xl font-bold text-gray-900 mb-4">Meet Our Dedicated Team</h2>
-            <p className="text-xl text-gray-600">Experienced Educators Committed to Your Child's Success</p>
+            <h2 className="text-4xl font-bold text-gray-900 mb-4">
+              Meet Our Dedicated Team
+            </h2>
+            <p className="text-xl text-gray-600">
+              Experienced Educators Committed to Your Child's Success
+            </p>
           </div>
           <div className="grid md:grid-cols-4 gap-8">
             <div className="bg-white rounded-xl shadow-lg overflow-hidden text-center">
@@ -236,8 +289,12 @@ export default function About() {
                 className="w-full h-64 object-cover"
               />
               <div className="p-6">
-                <h3 className="text-xl font-bold text-gray-900 mb-1">Dr. Priya Sharma</h3>
-                <p className="text-purple-600 font-semibold mb-2">Director & Founder</p>
+                <h3 className="text-xl font-bold text-gray-900 mb-1">
+                  Dr. Priya Sharma
+                </h3>
+                <p className="text-purple-600 font-semibold mb-2">
+                  Director & Founder
+                </p>
                 <p className="text-sm text-gray-600">
                   Ph.D. in Early Childhood Education, 20+ years experience
                 </p>
@@ -250,7 +307,9 @@ export default function About() {
                 className="w-full h-64 object-cover"
               />
               <div className="p-6">
-                <h3 className="text-xl font-bold text-gray-900 mb-1">Anita Desai</h3>
+                <h3 className="text-xl font-bold text-gray-900 mb-1">
+                  Anita Desai
+                </h3>
                 <p className="text-purple-600 font-semibold mb-2">Principal</p>
                 <p className="text-sm text-gray-600">
                   M.Ed., Montessori Certified, 15 years in preschool education
@@ -264,8 +323,12 @@ export default function About() {
                 className="w-full h-64 object-cover"
               />
               <div className="p-6">
-                <h3 className="text-xl font-bold text-gray-900 mb-1">Kavita Patel</h3>
-                <p className="text-purple-600 font-semibold mb-2">Lead Teacher</p>
+                <h3 className="text-xl font-bold text-gray-900 mb-1">
+                  Kavita Patel
+                </h3>
+                <p className="text-purple-600 font-semibold mb-2">
+                  Lead Teacher
+                </p>
                 <p className="text-sm text-gray-600">
                   B.Ed., Specialization in Playway Methods, 10 years experience
                 </p>
@@ -278,10 +341,15 @@ export default function About() {
                 className="w-full h-64 object-cover"
               />
               <div className="p-6">
-                <h3 className="text-xl font-bold text-gray-900 mb-1">Ravi Kumar</h3>
-                <p className="text-purple-600 font-semibold mb-2">Music & Arts Teacher</p>
+                <h3 className="text-xl font-bold text-gray-900 mb-1">
+                  Anisha Ashi
+                </h3>
+                <p className="text-purple-600 font-semibold mb-2">
+                  Music & Arts Teacher
+                </p>
                 <p className="text-sm text-gray-600">
-                  Classical Music Graduate, Specialization in Child Arts Education
+                  Classical Music Graduate, Specialization in Child Arts
+                  Education
                 </p>
               </div>
             </div>
@@ -293,29 +361,49 @@ export default function About() {
       <section className="py-16 px-4">
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-12">
-            <h2 className="text-4xl font-bold text-gray-900 mb-4">Celebrating Our Culture</h2>
-            <p className="text-xl text-gray-600">Special Events & Festivals Throughout the Year</p>
+            <h2 className="text-4xl font-bold text-gray-900 mb-4">
+              Celebrating Our Culture
+            </h2>
+            <p className="text-xl text-gray-600">
+              Special Events & Festivals Throughout the Year
+            </p>
           </div>
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
             <div className="bg-gradient-to-br from-orange-100 to-yellow-100 p-6 rounded-xl text-center">
               <div className="text-5xl mb-3">🪔</div>
-              <h3 className="text-lg font-bold text-gray-900 mb-2">Diwali Celebration</h3>
-              <p className="text-sm text-gray-600">Festival of lights, rangoli making, and traditional sweets</p>
+              <h3 className="text-lg font-bold text-gray-900 mb-2">
+                Diwali Celebration
+              </h3>
+              <p className="text-sm text-gray-600">
+                Festival of lights, rangoli making, and traditional sweets
+              </p>
             </div>
             <div className="bg-gradient-to-br from-pink-100 to-purple-100 p-6 rounded-xl text-center">
               <div className="text-5xl mb-3">🎨</div>
-              <h3 className="text-lg font-bold text-gray-900 mb-2">Holi Fun Day</h3>
-              <p className="text-sm text-gray-600">Safe color play, music, dance, and festive treats</p>
+              <h3 className="text-lg font-bold text-gray-900 mb-2">
+                Holi Fun Day
+              </h3>
+              <p className="text-sm text-gray-600">
+                Safe color play, music, dance, and festive treats
+              </p>
             </div>
             <div className="bg-gradient-to-br from-green-100 to-teal-100 p-6 rounded-xl text-center">
               <div className="text-5xl mb-3">🌾</div>
-              <h3 className="text-lg font-bold text-gray-900 mb-2">Harvest Festivals</h3>
-              <p className="text-sm text-gray-600">Pongal, Baisakhi, Onam - celebrating diversity</p>
+              <h3 className="text-lg font-bold text-gray-900 mb-2">
+                Harvest Festivals
+              </h3>
+              <p className="text-sm text-gray-600">
+                Pongal, Baisakhi, Onam - celebrating diversity
+              </p>
             </div>
             <div className="bg-gradient-to-br from-blue-100 to-indigo-100 p-6 rounded-xl text-center">
               <div className="text-5xl mb-3">📖</div>
-              <h3 className="text-lg font-bold text-gray-900 mb-2">Saraswati Puja</h3>
-              <p className="text-sm text-gray-600">Honoring knowledge, books, and learning</p>
+              <h3 className="text-lg font-bold text-gray-900 mb-2">
+                Saraswati Puja
+              </h3>
+              <p className="text-sm text-gray-600">
+                Honoring knowledge, books, and learning
+              </p>
             </div>
           </div>
         </div>
@@ -326,7 +414,8 @@ export default function About() {
         <div className="max-w-4xl mx-auto text-center">
           <h2 className="text-4xl font-bold mb-4">Ready to Join Our Family?</h2>
           <p className="text-xl mb-8 opacity-90">
-            Schedule a tour to experience our unique blend of Indian values and modern education
+            Schedule a tour to experience our unique blend of Indian values and
+            modern education
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link href="/admissions">

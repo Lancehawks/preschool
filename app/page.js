@@ -629,76 +629,116 @@ export default function Home() {
             </p>
           </div>
 
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6">
             {/* Gallery 1 - Art Class */}
-            <div className="relative group overflow-hidden rounded-3xl shadow-xl transform hover:scale-110 hover:rotate-3 transition-all duration-300 border-4 border-pink-300">
-              <div className="w-full h-64 bg-gradient-to-br from-pink-200 via-rose-200 to-red-200 flex items-center justify-center relative">
-                <div className="absolute top-4 left-4 w-12 h-12 bg-yellow-400 rounded-full flex items-center justify-center text-2xl animate-wiggle border-3 border-white">
-                  🖌️
-                </div>
-                <div className="absolute bottom-4 right-4 w-16 h-16 bg-purple-400 rounded-full flex items-center justify-center text-3xl animate-bounce-slow border-3 border-white">
-                  🎨
-                </div>
-                <div className="text-8xl animate-float">🖍️</div>
-                <div className="absolute inset-0 bg-gradient-to-t from-purple-900/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end">
-                  <p className="text-white font-bold p-4 text-lg">
-                    Art Class Fun 🎨
-                  </p>
-                </div>
+            <div className="relative group overflow-hidden rounded-xl sm:rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300">
+              <img
+                src="https://images.unsplash.com/photo-1587654780291-39c9404d746b?w=400&h=400&fit=crop"
+                alt="Children engaged in art and craft activities"
+                className="w-full h-48 sm:h-64 object-cover transform group-hover:scale-110 transition-transform duration-300"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-purple-900/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end">
+                <p className="text-white font-bold p-3 sm:p-4 text-sm sm:text-lg">
+                  Art & Creativity
+                </p>
               </div>
             </div>
 
-            {/* Gallery 2 - Outdoor Adventures */}
-            <div className="relative group overflow-hidden rounded-3xl shadow-xl transform hover:scale-110 hover:rotate-3 transition-all duration-300 border-4 border-green-300">
-              <div className="w-full h-64 bg-gradient-to-br from-green-200 via-emerald-200 to-teal-200 flex items-center justify-center relative">
-                <div className="absolute top-4 right-4 w-12 h-12 bg-yellow-400 rounded-full flex items-center justify-center text-2xl animate-bounce-slow border-3 border-white">
-                  ☀️
-                </div>
-                <div className="absolute bottom-4 left-4 w-16 h-16 bg-blue-400 rounded-full flex items-center justify-center text-3xl animate-wiggle border-3 border-white">
-                  ⚽
-                </div>
-                <div className="text-8xl animate-bounce-slow">🌳</div>
-                <div className="absolute inset-0 bg-gradient-to-t from-purple-900/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end">
-                  <p className="text-white font-bold p-4 text-lg">
-                    Outdoor Adventures 🌳
-                  </p>
-                </div>
+            {/* Gallery 2 - Outdoor Play */}
+            <div className="relative group overflow-hidden rounded-xl sm:rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300">
+              <img
+                src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?w=400&h=400&fit=crop"
+                alt="Kids playing outdoors in playground"
+                className="w-full h-48 sm:h-64 object-cover transform group-hover:scale-110 transition-transform duration-300"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-purple-900/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end">
+                <p className="text-white font-bold p-3 sm:p-4 text-sm sm:text-lg">
+                  Outdoor Play
+                </p>
               </div>
             </div>
 
-            {/* Gallery 3 - Story Time */}
-            <div className="relative group overflow-hidden rounded-3xl shadow-xl transform hover:scale-110 hover:rotate-3 transition-all duration-300 border-4 border-blue-300">
-              <div className="w-full h-64 bg-gradient-to-br from-blue-200 via-indigo-200 to-purple-200 flex items-center justify-center relative">
-                <div className="absolute top-4 left-4 w-12 h-12 bg-pink-400 rounded-full flex items-center justify-center text-2xl animate-float border-3 border-white">
-                  ✨
-                </div>
-                <div className="absolute bottom-4 right-4 w-16 h-16 bg-yellow-400 rounded-full flex items-center justify-center text-3xl animate-wiggle border-3 border-white">
-                  📖
-                </div>
-                <div className="text-8xl animate-wiggle">📚</div>
-                <div className="absolute inset-0 bg-gradient-to-t from-purple-900/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end">
-                  <p className="text-white font-bold p-4 text-lg">
-                    Story Time Magic 📚
-                  </p>
-                </div>
+            {/* Gallery 3 - Learning */}
+            <div className="relative group overflow-hidden rounded-xl sm:rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300">
+              <img
+                src="https://images.unsplash.com/photo-1596464716127-f2a82984de30?w=400&h=400&fit=crop"
+                alt="Children learning with teacher in classroom"
+                className="w-full h-48 sm:h-64 object-cover transform group-hover:scale-110 transition-transform duration-300"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-purple-900/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end">
+                <p className="text-white font-bold p-3 sm:p-4 text-sm sm:text-lg">
+                  Interactive Learning
+                </p>
               </div>
             </div>
 
-            {/* Gallery 4 - Discovery Time */}
-            <div className="relative group overflow-hidden rounded-3xl shadow-xl transform hover:scale-110 hover:rotate-3 transition-all duration-300 border-4 border-orange-300">
-              <div className="w-full h-64 bg-gradient-to-br from-orange-200 via-amber-200 to-yellow-200 flex items-center justify-center relative">
-                <div className="absolute top-4 right-4 w-12 h-12 bg-green-400 rounded-full flex items-center justify-center text-2xl animate-bounce-slow border-3 border-white">
-                  💡
-                </div>
-                <div className="absolute bottom-4 left-4 w-16 h-16 bg-purple-400 rounded-full flex items-center justify-center text-3xl animate-float border-3 border-white">
-                  🧪
-                </div>
-                <div className="text-8xl animate-float">🔬</div>
-                <div className="absolute inset-0 bg-gradient-to-t from-purple-900/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end">
-                  <p className="text-white font-bold p-4 text-lg">
-                    Discovery Time 🔬
-                  </p>
-                </div>
+            {/* Gallery 4 - Group Activities */}
+            <div className="relative group overflow-hidden rounded-xl sm:rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300">
+              <img
+                src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=400&h=400&fit=crop"
+                alt="Group of children doing activities together"
+                className="w-full h-48 sm:h-64 object-cover transform group-hover:scale-110 transition-transform duration-300"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-purple-900/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end">
+                <p className="text-white font-bold p-3 sm:p-4 text-sm sm:text-lg">
+                  Group Activities
+                </p>
+              </div>
+            </div>
+
+            {/* Gallery 5 - Music Time */}
+            <div className="relative group overflow-hidden rounded-xl sm:rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300">
+              <img
+                src="https://images.unsplash.com/photo-1544776193-352d25ca82cd?w=400&h=400&fit=crop"
+                alt="Kids enjoying music and movement activities"
+                className="w-full h-48 sm:h-64 object-cover transform group-hover:scale-110 transition-transform duration-300"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-purple-900/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end">
+                <p className="text-white font-bold p-3 sm:p-4 text-sm sm:text-lg">
+                  Music & Dance
+                </p>
+              </div>
+            </div>
+
+            {/* Gallery 6 - Reading */}
+            <div className="relative group overflow-hidden rounded-xl sm:rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300">
+              <img
+                src="https://images.unsplash.com/photo-1516627145497-ae6968895b74?w=400&h=400&fit=crop"
+                alt="Children reading books in library corner"
+                className="w-full h-48 sm:h-64 object-cover transform group-hover:scale-110 transition-transform duration-300"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-purple-900/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end">
+                <p className="text-white font-bold p-3 sm:p-4 text-sm sm:text-lg">
+                  Story Time
+                </p>
+              </div>
+            </div>
+
+            {/* Gallery 7 - STEM */}
+            <div className="relative group overflow-hidden rounded-xl sm:rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300">
+              <img
+                src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=400&h=400&fit=crop"
+                alt="Children engaged in science activities"
+                className="w-full h-48 sm:h-64 object-cover transform group-hover:scale-110 transition-transform duration-300"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-purple-900/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end">
+                <p className="text-white font-bold p-3 sm:p-4 text-sm sm:text-lg">
+                  STEM Exploration
+                </p>
+              </div>
+            </div>
+
+            {/* Gallery 8 - Snack Time */}
+            <div className="relative group overflow-hidden rounded-xl sm:rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300">
+              <img
+                src="https://images.unsplash.com/photo-1606761568499-6d2451b23c66?w=400&h=400&fit=crop"
+                alt="Healthy snack time with children"
+                className="w-full h-48 sm:h-64 object-cover transform group-hover:scale-110 transition-transform duration-300"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-purple-900/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end">
+                <p className="text-white font-bold p-3 sm:p-4 text-sm sm:text-lg">
+                  Healthy Meals
+                </p>
               </div>
             </div>
           </div>
